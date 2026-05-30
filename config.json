@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippinguender",
+        "uuid": 4041240,
+        "checksum": "puy31h"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
